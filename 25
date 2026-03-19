@@ -23,6 +23,7 @@ int main() {
 			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i + 1 << ": ";
 			cin >> arrInt1[i];
 		}
+		cout << endl;
 		for (int i = 0; i < 225; i++)
 		{
 			if (arrInt1[i] == 1)
@@ -33,7 +34,7 @@ int main() {
 			{
 				cout << ". ";
 			}
-			if (i % 15 == 0 and i != 0)
+			if ((i+1) % 15 == 0)
 			{
 				cout << endl;
 			}
@@ -43,17 +44,48 @@ int main() {
 	{
 		for (int i = 0; i < 400; i++)
 		{
-			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i << ": ";
-			cin >> arrInt2[i];
+			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i + 1 << ": ";
+			cin >> arrInt1[i];
+		}
+		cout << endl;
+		for (int i = 0; i < 400; i++)
+		{
+			if (arrInt1[i] == 1)
+			{
+				cout << "# ";
+			}
+			else
+			{
+				cout << ". ";
+			}
+			if ((i + 1) % 20 == 0)
+			{
+				cout << endl;
+			}
 		}
 	}
 	if (size == '3')
 	{
 		for (int i = 0; i < 900; i++)
 		{
-			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i << ": ";
-			cin >> arrInt3[i];
+			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i + 1 << ": ";
+			cin >> arrInt1[i];
+		}
+		cout << endl;
+		for (int i = 0; i < 900; i++)
+		{
+			if (arrInt1[i] == 1)
+			{
+				cout << "# ";
+			}
+			else
+			{
+				cout << ". ";
+			}
+			if ((i + 1) % 30 == 0)
+			{
+				cout << endl;
+			}
 		}
 	}
 }
-// недоделано
