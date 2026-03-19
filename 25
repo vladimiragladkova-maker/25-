@@ -1,0 +1,59 @@
+# include <iostream>;
+# include <conio.h>;
+using namespace std;
+
+int main() {
+
+	setlocale(0, "");
+
+	int size;
+	int arrInt1[225];
+	int arrInt2[400];
+	int arrInt3[900];
+
+	cout << "[ + ] Программа - 'Лабиринт'" << endl << "[ + ] Размер карты" << endl << "[ 1 ] 15 x 15" << endl << "[ 2 ] 20 x 20" << endl << "[ 3 ] 30 x 30" << endl << "[ + ] Выберите размер: ";
+	size = _getch();
+
+	system("cls");
+
+	if (size == '1')
+	{
+		for (int i = 0; i < 225; i++)
+		{
+			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i + 1 << ": ";
+			cin >> arrInt1[i];
+		}
+		for (int i = 0; i < 225; i++)
+		{
+			if (arrInt1[i] == 1)
+			{
+				cout << "# ";
+			}
+			else
+			{
+				cout << ". ";
+			}
+			if (i % 15 == 0 and i != 0)
+			{
+				cout << endl;
+			}
+		}
+	}
+	if (size == '2')
+	{
+		for (int i = 0; i < 400; i++)
+		{
+			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i << ": ";
+			cin >> arrInt2[i];
+		}
+	}
+	if (size == '3')
+	{
+		for (int i = 0; i < 900; i++)
+		{
+			cout << "[ 1 ] Свободна / [ 0 ] Занята | ячейка " << i << ": ";
+			cin >> arrInt3[i];
+		}
+	}
+}
+// недоделано
